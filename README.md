@@ -15,3 +15,5 @@ Tem que ser internacional
 Alta jogabilidade em prol de uma interface absurdamente simples
 
 Bichinho igual do claude code
+
+https://drive.google.com/file/d/1QWx6LNQ9QlFMYj_aS3qajYwkawpoL2-W/view?usp=sharing
